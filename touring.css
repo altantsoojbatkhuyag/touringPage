@@ -1,0 +1,49 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+.flex {
+  display: flex;
+}
+.title {
+  text-align: center;
+}
+.noneDisplay {
+  display: none;
+}
+.includes {
+  display: flex;
+  width: 500px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  /* border: 1px solid red; */
+  /* display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 8px;
+  text-align: center;
+  padding-top: 80px; */
+}
+
+.div {
+  width: 150px;
+  height: 150px;
+  text-align: center;
+}
+.image {
+  width: 150px;
+  height: 80px;
+  flex-wrap: wrap;
+}
+.textT {
+  text-align: center;
+  background-color: bisque;
+}
+.refreshButton {
+  width: 100px;
+  height: 40px;
+}
+.inactiveButton {
+  justify-content: center;
+}
